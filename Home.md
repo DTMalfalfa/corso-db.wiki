@@ -35,14 +35,14 @@ When we do make an update, it's purely optional and only to enhance CorsoDB for 
 We do not respond to these emails that we receive - we'll direct a response from our own email server - here's how to get the best response from us:<br />
 <br />
 `
-Hi CorsoDB!<br />
-Idea Title<br />
-Idea Description<br />
-Details of Changes<br />
-Sources of any extra components<br />
-Your name<br />
-Your email<br />
-<br />
+Hi CorsoDB!
+Idea Title
+Idea Description
+Details of Changes
+Sources of any extra components
+Your name
+Your email
+
 Thanks, Your name. :)
 `
 **NOTE: That smiley face at the end is OPTIONAL, but we always look at emails with smileys FIRST :P **
