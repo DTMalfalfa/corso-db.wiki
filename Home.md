@@ -43,4 +43,9 @@ Your name<br />
 Your email<br />
 
 Thanks, Your name. :)<br />
-**NOTE: That smiley face at the end is OPTIONAL, but we always look at emails with smileys FIRST :P **
+<br />
+**NOTE: That smiley face at the end is OPTIONAL, but we always look at emails with smileys FIRST :P **<br />
+<br />
+***
+Much love,<br />
+CorsoDB Dev Team
